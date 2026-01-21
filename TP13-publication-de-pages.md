@@ -1,4 +1,4 @@
-### Publier la documentation du projet
+# Publier la documentation du projet
 
 En parallèle au déploiement de sysinfo on va créer un job permettant de mettre à disposition la documentation du projet.
 
