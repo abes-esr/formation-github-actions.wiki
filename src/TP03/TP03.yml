@@ -1,0 +1,15 @@
+name: TP03-container
+on: push
+
+jobs:
+  network-and-system:
+    runs-on: ubuntu-latest
+    container:
+      image: alpine:3.22
+    steps:
+      - name: install lsblk
+        run: apk add lsblk
+      - name: stockage information
+        run: lsblk
+      - name: kernel information
+        run: uname -a

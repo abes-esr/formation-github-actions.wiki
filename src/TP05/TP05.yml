@@ -1,0 +1,25 @@
+name: TP05‐environnement‐predefini
+on: push
+
+jobs:
+  C-ci:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v6
+      - name: sysinfo compilation
+        run: make build
+
+  Py-ci:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v6
+      - name: Python environment
+        uses: actions/setup-python@v6
+        with:
+          python-version: 3.12
+      - name: lint verification
+        run: |
+          pip install ifaddr psutil pylint
+          pylint --disable=missing-docstring script/mysystem/mysystem.py

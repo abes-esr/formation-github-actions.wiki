@@ -1,0 +1,11 @@
+name: TP04-action
+on: push
+
+jobs:
+  C-ci:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v6
+      - name: sysinfo compilation
+        run: make build
