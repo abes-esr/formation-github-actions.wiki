@@ -11,3 +11,4 @@
 * [TP 11 - Usage du cache](TP11-usage-du-cache)
 * [TP 12 - Environnement](TP12-environnement)
 * [TP 13 - Publication de pages](TP13-publication-de-pages)
+* [TP 14 - Création d'une image docker](TP14-creation-image-docker)
